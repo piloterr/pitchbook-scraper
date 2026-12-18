@@ -8,15 +8,15 @@
 
 The **Piloterr PitchBook Scraper API** lets you extract public data from PitchBook as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **PitchBook Company Info API** — Get a PitchBook company profile: overview, funding, competitors and more via browser rendering.
-- **PitchBook Search API** — Search PitchBook for companies, news and profiles by keyword or search URL via browser rendering.
+- **PitchBook Company Info API** — PitchBook company API: get a company profile by ID or URL with overview, office, industries, funding, competitors and investments when public.
+- **PitchBook Search API** — PitchBook search API: search companies, investors, funds, advisors, news and research by keyword or PitchBook search URL.
 
 Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [PitchBook Company Info API](#pitchbook-company-info-api) | `/v2/pitchbook/company/info` | 200 | Get a PitchBook company profile |
-| [PitchBook Search API](#pitchbook-search-api) | `/v2/pitchbook/search` | 200 | Search PitchBook for companies, news and profiles by keyword or search URL via browser rendering. |
+| [PitchBook Company Info API](#pitchbook-company-info-api) | `/v2/pitchbook/company/info` | 200 | PitchBook company API |
+| [PitchBook Search API](#pitchbook-search-api) | `/v2/pitchbook/search` | 200 | PitchBook search API |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## PitchBook Company Info API
 
-Get a PitchBook company profile: overview, funding, competitors and more via browser rendering.
+PitchBook company API: get a company profile by ID or URL with overview, office, industries, funding, competitors and investments when public.
 
 `GET | POST https://api.piloterr.com/v2/pitchbook/company/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -168,7 +168,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## PitchBook Search API
 
-Search PitchBook for companies, news and profiles by keyword or search URL via browser rendering.
+PitchBook search API: search companies, investors, funds, advisors, news and research by keyword or PitchBook search URL.
 
 `GET | POST https://api.piloterr.com/v2/pitchbook/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
